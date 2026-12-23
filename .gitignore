@@ -1,0 +1,10 @@
+# big / generated stuff
+.venv/
+hand_landmarker.task
+
+# python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
